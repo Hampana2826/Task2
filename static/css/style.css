@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    margin: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2d2d2d;
+    padding: 15px 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* Card */
+.card {
+    background-color: #f1f1f1;
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 5px solid green;
+    border-radius: 6px;
+}
+
+/* Headings */
+h1 {
+    color: #333;
+}
+
+h2 {
+    color: green;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
